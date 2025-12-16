@@ -1,0 +1,9 @@
+{
+  "hello": "hello",
+  "welcome": "welcome",
+  "sideBar": {
+    "userManagement": "User Management",
+    "projectList": "project list",
+    "skills": "skills"
+  }
+}

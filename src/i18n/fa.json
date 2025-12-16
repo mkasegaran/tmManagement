@@ -1,0 +1,9 @@
+{
+  "hello": "سلام",
+  "welcome": "به سایت ما خوش آمدید",
+  "sideBar": {
+    "userManagement": "مدیریت کاربران",
+    "projectList": "لیست پروژه ها",
+    "skills": "مهارت ها"
+  }
+}
